@@ -1,0 +1,91 @@
+:root{
+    --primary:#4facfe;
+    --secondary:#00f2fe;
+    --dark:#1e1e2f;
+}
+
+*{
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    width:360px;
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 25px 60px rgba(0,0,0,.25);
+    animation:slideIn .8s ease;
+}
+
+@keyframes slideIn{
+    from{opacity:0;transform:translateY(40px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+h2{
+    text-align:center;
+    color:var(--dark);
+}
+
+label{
+    font-weight:600;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:6px 0 10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+.candidate{
+    background:#f4f6fb;
+    padding:15px;
+    border-radius:14px;
+    margin:12px 0;
+    text-align:center;
+}
+
+.msg{
+    margin-top:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.success{color:green;}
+.error{color:red;}
+.backBtn{
+    background:#444;
+    margin-top:10px;
+}
